@@ -669,7 +669,7 @@ def detect_app_dir(ctx, override=None):
         if os.path.isfile(os.path.join(p, "app.py")) or os.path.isfile(os.path.join(p, "AIDraw.exe")) \
                 or os.path.isfile(os.path.join(p, "data", "presets.json")):
             return p, src
-    # 再往下找一层（发布包常把程序放在子目录，如 01_发售版\AIDraw）
+    # 再往下找一层（发布包常把程序放在子目录，如 01_程序本体\AIDraw）
     for base in (os.path.dirname(SCRIPT_DIR), os.getcwd()):
         if not os.path.isdir(base):
             continue
@@ -755,7 +755,7 @@ def chk_data_json(rep: Report, ctx):
         if len(empty) == len(DATA_FILES):
             rep.add("data-json", "配置数据 data\\*.json", WARN, detail + "｜全是空模板",
                     "四个 json 能解析但条数都是 0 —— 程序界面里的预设/角色/风格会是空列表（能出图，只是没内容）。"
-                    "这是发售包数据没拷全的表现，不是环境故障。下一步：AGENTS-DEPLOY.md 阶段 4，"
+                    "这是发布包数据没拷全的表现，不是环境故障。下一步：AGENTS-DEPLOY.md 阶段 4，"
                     "把发布数据的 data\\ 整个目录复制过来。v1.1.1 出厂数据的正确条数是 预设 268 / 角色 LoRA 4 / 风格 LoRA 13 / 预设组 4；四个文件全 0 条 = 拷成了空模板（装错），不是正常状态。",
                     {"dir": ad_data, "counts": counts})
         elif empty:
@@ -770,7 +770,7 @@ def chk_data_json(rep: Report, ctx):
                 "修之前先备份那份坏文件（复制，不要移动）。", {"dir": ad_data, "bad": bad})
     else:
         rep.add("data-json", "配置数据 data\\*.json", FAIL, detail,
-                "四个数据文件都没就位。下一步：AGENTS-DEPLOY.md 阶段 4，把发售包的 data\\ 目录复制进程序目录。",
+                "四个数据文件都没就位。下一步：AGENTS-DEPLOY.md 阶段 4，把发布包的 data\\ 目录复制进程序目录。",
                 {"dir": ad_data, "missing": list(DATA_FILES)})
 
 

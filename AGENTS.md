@@ -23,15 +23,15 @@ curl --noproxy '*' -m 5 http://127.0.0.1:8188/system_stats   # 有 JSON = ComfyU
 1. **ComfyUI 在不在、跑没跑** → 没装就跑 `AIDraw_03_AI部署包\install_comfyui.ps1`（脚本会自动找已有目录，不会重装）。
 2. **底模在不在** → `<ComfyUI>\models\checkpoints\Illustrious-XL-v2.0.safetensors`，
    sha256 应为 `c2a1a3eaa13d4c107dc7e00c3fe830cab427aa026362740ea094745b3422a331`。
-   下载直链在 `AIDraw_01_发售版\LoRA与模型_下载清单.md` 第 1 节（走 hf-mirror 即可，不需要翻墙）。
-3. **放程序** → 把 `AIDraw_01_发售版\` 整个复制到 `D:\AIDraw\` 这类**无中文无空格**目录（不要原地改仓库里的文件，不要往 `C:\Program Files` 里放）。
+   下载直链在 `AIDraw_01_程序本体\LoRA与模型_下载清单.md` 第 1 节（走 hf-mirror 即可，不需要翻墙）。
+3. **放程序** → 把 `AIDraw_01_程序本体\` 整个复制到 `D:\AIDraw\` 这类**无中文无空格**目录（不要原地改仓库里的文件，不要往 `C:\Program Files` 里放）。
 4. **认 ComfyUI 目录** → 双击 `AIDraw.exe` 后看首屏灰字。认不出就在程序目录建 `settings.json`：
    `{"comfy_dir": "D:\ComfyUI", "server": "http://127.0.0.1:8188"}`，或设环境变量 `AIDRAW_COMFY_DIR`。
 5. **出第一张图** → 预设组选「标准美」，点 `生成`；`出图\` 出现 `图_<种子>.png` 即完成。
    把这张图的完整路径给用户看一眼，比说「装好了」有用。
 
 完整分阶段流程（含每一阶段的验收口径）在 **`AIDraw_03_AI部署包\AGENTS-DEPLOY.md`**，拿不准就按它走。
-每完成一个阶段跑一次体检：`cd AIDraw_03_AI部署包 && python -X utf8 doctor.py --app-dir "..\AIDraw_01_发售版"`。
+每完成一个阶段跑一次体检：`cd AIDraw_03_AI部署包 && python -X utf8 doctor.py --app-dir "..\AIDraw_01_程序本体"`。
 
 ## 硬规则
 

@@ -80,7 +80,7 @@ echo 交付： %APPNAME%.exe + data 文件夹（同一目录）+ 启动程序.ba
 for %%F in ("%~dp0%APPNAME%.exe") do set "EXESIZE=%%~zF"
 echo 成品大小： %EXESIZE% 字节（正常约 32,112,199 B）
 if %EXESIZE% LSS 26000000 (
-  echo [警告] 体积明显偏小，多半是 tkinterdnd2 没被打进去 —— 这个 exe 能开、但拖拽导入失效，别发给客户。
+  echo [警告] 体积明显偏小，多半是 tkinterdnd2 没被打进去 —— 这个 exe 能开、但拖拽导入失效，别发给用户。
 )
 
 echo 出图目录会在首次运行时自动创建为  同目录\出图

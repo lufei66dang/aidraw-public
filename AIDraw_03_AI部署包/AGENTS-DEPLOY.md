@@ -1,4 +1,4 @@
-# AIDraw 发售版 · AI 部署作业手册（AGENTS-DEPLOY.md）
+# AIDraw 开源版 · AI 部署作业手册（AGENTS-DEPLOY.md）
 
 > **读者是 AI 助手**（Claude / GPT / Qoder / 通义 / Cursor 等任意能执行命令的助手）。
 > **任务**：把一台 Windows 机器从「什么都没装」推进到「AIDraw 出第一张图」，或在已有环境上只做「接通」。
@@ -79,7 +79,7 @@ python doctor.py
 | PowerShell 里访问本机服务一律写 `curl.exe` | PowerShell 5.1 的 `curl` 是 `Invoke-WebRequest` 别名，参数不兼容，报错信息具有误导性 |
 | 访问 `127.0.0.1` 一律加 `--noproxy "*"` | 机器若开了系统代理且例外里没有 `127.0.0.1`，请求会被代理拦下，表现成「ComfyUI 连不上」的假故障 |
 | PowerShell 5.1 不支持 `&&` | 用 `;` 分隔；或换 PowerShell 7 / cmd |
-| 含空格或中文的路径必须加引号 | `cd /d "D:\AIDraw\01_发售版"`（把 `D:\AIDraw` 换成程序实际所在目录） |
+| 含空格或中文的路径必须加引号 | `cd /d "D:\AIDraw\01_程序本体"`（把 `D:\AIDraw` 换成程序实际所在目录） |
 | `.ps1` 执行被策略拦时 | 用 `powershell -NoProfile -ExecutionPolicy Bypass -File 脚本.ps1`，**不要**全局改执行策略 |
 | 长命令写 cmd 时用 `chcp 65001` | 避免中文输出乱码 |
 | 本手册里所有 `<尖括号>` 都要替换成真实值 | 直接粘贴执行会报错 |
@@ -322,7 +322,7 @@ certutil -hashfile "D:\ComfyUI\models\checkpoints\Illustrious-XL-v2.0.safetensor
 
 ### 6.1 LoRA
 
-发售版可选 LoRA 已在 `模型清单.json` 里（含官方直链、体积、sha256、落地目录、触发词）：
+开源版可选 LoRA 已在 `模型清单.json` 里（含官方直链、体积、sha256、落地目录、触发词）：
 
 ```powershell
 python .\download_models.py --list
@@ -337,7 +337,7 @@ python .\download_models.py --all --list                    # 看可选项（Sta
 
 ### 6.2 预设数据（data\ 四个 json）
 
-程序读 `程序目录\data\` 下的 `presets.json`（顶层 `presets` 数组）、`character_loras.json`（`loras`）、`style_loras.json`（`styles`）、`preset_groups.json`（`groups`）。发售包里已经带着这个 `data\` 目录，正常情况**整目录复制即可**，不需要你生成内容。
+程序读 `程序目录\data\` 下的 `presets.json`（顶层 `presets` 数组）、`character_loras.json`（`loras`）、`style_loras.json`（`styles`）、`preset_groups.json`（`groups`）。发布包里已经带着这个 `data\` 目录，正常情况**整目录复制即可**，不需要你生成内容。
 
 ```powershell
 # 只读校验四个文件能否解析、各有多少条（不写盘）
@@ -458,7 +458,7 @@ for ($i=0; $i -lt 24; $i++) {
 | **R-09** | `git clone` 失败 / *Could not resolve host: github.com* | GitHub 直连不稳（实测时有时无）；`api.github.com` 反而通 | `curl.exe -sI https://github.com -o NUL -w "%{http_code}"`；`curl.exe -sI https://api.github.com -o NUL -w "%{http_code}"`；`git ls-remote --tags https://github.com/Comfy-Org/ComfyUI.git` | 走镜像：`git clone --depth 1 https://gh-proxy.com/https://github.com/Comfy-Org/ComfyUI.git D:\ComfyUI`（实测 gh-proxy 可用；gitclone.com 实测 502，装上就好，别写死）。或让用户浏览器下 zip 解压 |
 | **R-10** | `python` 不是命令 / 版本太老 | 没装 Python，或 PATH 没配 | `python --version`；`py -0` 列出已装版本 | 走阶段 1；有 `py` 启动器就用 `py -3.12` 代替 `python`（不改 PATH 也能干活） |
 | **R-11** | pip 装依赖超时 / *SSLError* / 找不到包 | 默认源慢或被中间设备干扰；镜像不通（实测清华在这台机器上不通） | `python doctor.py` 的「外网连通性」条目；`pip config list` | 换镜像：`-i https://mirrors.aliyun.com/pypi/simple/ --trusted-host mirrors.aliyun.com`（阿里实测可用）。torch 单独走 `--index-url https://download.pytorch.org/whl/cu126`（实测可用） |
-| **R-12** | 程序打不开 / 出图目录乱 / 路径报错 | 路径含中文或空格且命令没加引号；或整包放在只读介质/压缩软件临时目录里 | `Get-ChildItem "D:\AIDraw\01_发售版" \| Select Name`（带引号能否列出；路径换成程序实际所在目录） | 命令一律加引号；把整个程序文件夹移到 `D:\AIDraw\` 这类**无中文无空格**路径再试（移动前先问用户）。别在 OneDrive 同步目录里跑，会被占用 |
+| **R-12** | 程序打不开 / 出图目录乱 / 路径报错 | 路径含中文或空格且命令没加引号；或整包放在只读介质/压缩软件临时目录里 | `Get-ChildItem "D:\AIDraw\01_程序本体" \| Select Name`（带引号能否列出；路径换成程序实际所在目录） | 命令一律加引号；把整个程序文件夹移到 `D:\AIDraw\` 这类**无中文无空格**路径再试（移动前先问用户）。别在 OneDrive 同步目录里跑，会被占用 |
 | **R-13** | 启动报 *ModuleNotFoundError: tkinterdnd2* / 窗口打不开 | 源码形态运行时缺拖拽组件（打包形态通常已内置） | `python -c "import tkinterdnd2"` | 装一下：`python -m pip install tkinterdnd2 -i https://mirrors.aliyun.com/pypi/simple/`。它只影响拖拽导入，不装也能出图（程序里已做降级） |
 | **R-14** | exe 双击没反应 / 下载被删 / 秒退 | 杀软（Defender、360）拦截 PyInstaller 产物；防火墙拦本机端口 | 看 `%TEMP%\` 有无解压报错；事件查看器 → 应用程序日志；`Get-MpThreatDetection` 需管理员 | **不要自己关杀软**。向用户说明后由用户把程序目录加入白名单；或改用源码形态 `python app.py` 验证是否为打包问题 |
 | **R-15** | 点程序里「启动 ComfyUI」毫无反应 | 该功能靠 `<COMFY_DIR>\venv\Scripts\python.exe`，整合包用的是 `python_embeded\python.exe`，路径不存在 | `Test-Path "D:\ComfyUI\venv\Scripts\python.exe"`；`Test-Path "D:\ComfyUI\python_embeded\python.exe"` | 只有 `python_embeded` → 用批处理手动启动（阶段 2 的启动命令，换成该 python），别去改别人机器上的目录结构 |

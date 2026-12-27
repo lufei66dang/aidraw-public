@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-download_models.py —— AIDraw 发售版模型下载器（底模 / LoRA）
+download_models.py —— AIDraw 开源版模型下载器（底模 / LoRA）
 
 安全设计（红线）：
   * 默认【只打印执行计划】：不下载、不写文件。必须显式加 --yes 才真下。

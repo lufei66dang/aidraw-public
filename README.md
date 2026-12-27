@@ -18,9 +18,9 @@ git clone --branch v1.1.1 https://github.com/lufei66dang/aidraw-public.git
 
 **B. 自己动手**
 1. 先装好 ComfyUI（没有的话照 [`AIDraw_03_AI部署包\快速上手.md`](AIDraw_03_AI部署包/快速上手.md) 第一节，两条命令）。
-2. 下载底模 `Illustrious-XL-v2.0.safetensors`（6.46 GiB，直链和校验值在 `AIDraw_01_发售版\LoRA与模型_下载清单.md` 第 1 节）。
-3. 把 `AIDraw_01_发售版\` 整个文件夹放到一个**不含中文和空格**的路径（例：`D:\AIDraw\`），双击 `AIDraw.exe`。
-4. 手册：[`AIDraw_01_发售版\使用说明.md`](AIDraw_01_发售版/使用说明.md)。
+2. 下载底模 `Illustrious-XL-v2.0.safetensors`（6.46 GiB，直链和校验值在 `AIDraw_01_程序本体\LoRA与模型_下载清单.md` 第 1 节）。
+3. 把 `AIDraw_01_程序本体\` 整个文件夹放到一个**不含中文和空格**的路径（例：`D:\AIDraw\`），双击 `AIDraw.exe`。
+4. 手册：[`AIDraw_01_程序本体\使用说明.md`](AIDraw_01_程序本体/使用说明.md)。
 
 **只想下载不想用 git**：仓库页面上方 `Code → Download ZIP`，或直接开
 `https://github.com/lufei66dang/aidraw-public/archive/refs/tags/v1.1.1.zip`（想跟最新版把 `tags/v1.1.1` 换成 `heads/main`）
@@ -29,11 +29,11 @@ git clone --branch v1.1.1 https://github.com/lufei66dang/aidraw-public.git
 
 | 路径 | 说明 |
 | --- | --- |
-| `AIDraw_01_发售版\` | **成品本体**。双击 `AIDraw.exe` 就能用，不需要装 Python |
-| ├ `app.py` | 同一份程序的源码（5285 行 / 308,799 字节，md5 `cccf040604aa8af0bde0b3d68e4698e7`）——界面和逻辑都在这一里 |
+| `AIDraw_01_程序本体\` | **成品本体**。双击 `AIDraw.exe` 就能用，不需要装 Python |
+| ├ `app.py` | 同一份程序的源码（5284 行 / 308,793 字节，md5 `3cefcb0d9a15555d42ea690e1dd27f39`）——界面和逻辑都在这一里 |
 | ├ `data\` | 出厂数据：268 条预设 / 13 组、4 个预设组配方、13 条风格 LoRA 档案、4 条角色 LoRA 档案 |
 | ├ `LoRA与模型_下载清单.md` | 底模必下（带实测直链 + sha256）；LoRA 全部可选，附档案清单 |
-| ├ `使用说明.md` | 客户向手册：装机前置、首运顺序、五个页面、互斥规则、改数据格式、常见问题、隐私 |
+| ├ `使用说明.md` | 用户手册：装机前置、首运顺序、五个页面、互斥规则、改数据格式、常见问题、隐私 |
 | ├ `启动程序.bat` / `打包EXE.bat` | 有 exe 开 exe、没 exe 用 Python 跑源码；想自己重新打包用后者 |
 | └ `brand\AIDraw.ico` | 程序图标 |
 | `AIDraw_03_AI部署包\` | **给 AI 助手读的装机包**：分阶段 SOP `AGENTS-DEPLOY.md`、只读体检 `doctor.py`、下载脚本 `download_models.py`、`install_comfyui.ps1`、冒烟测试 workflow、`模型清单.json` |
@@ -44,7 +44,7 @@ git clone --branch v1.1.1 https://github.com/lufei66dang/aidraw-public.git
 1. ComfyUI 在跑：`curl --noproxy '*' http://127.0.0.1:8188/system_stats` 有 JSON 返回。
 2. 双击 `AIDraw.exe`，首屏灰字出现 `本地 ComfyUI：<目录> · 图片只存在你自己电脑 · 版本 v1.1.1`。
 3. 第 1 页 `预设组` 选「标准美」→ 点 `生成`。**一个 LoRA 都不挂也能出图**；`出图\` 里出现 `图_<种子>.png` 就算成功。
-4. 可选自检（只读、不改任何东西）：`cd AIDraw_03_AI部署包 && python -X utf8 doctor.py --app-dir "..\AIDraw_01_发售版"`，
+4. 可选自检（只读、不改任何东西）：`cd AIDraw_03_AI部署包 && python -X utf8 doctor.py --app-dir "..\AIDraw_01_程序本体"`，
    `[OK] 配置数据` 那行应打印 **presets 268 / character 4 / style 13 / groups 4**。
 
 ## 硬件与体积

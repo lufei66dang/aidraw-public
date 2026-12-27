@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    AIDraw（本地生图）发售版 —— ComfyUI 一键安装脚本（Windows PowerShell 5.1+）
+    AIDraw（本地生图）开源版 —— ComfyUI 一键安装脚本（Windows PowerShell 5.1+）
 
 .DESCRIPTION
     做的事：探测/校验目标目录 → git clone ComfyUI（GitHub 不通自动换镜像）→ 建 venv
@@ -68,7 +68,7 @@ function Invoke-Step {
 }
 
 Say "=============================================================================="
-Say " AIDraw 发售版 · ComfyUI 安装脚本   $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
+Say " AIDraw 开源版 · ComfyUI 安装脚本   $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
 Say " 目标目录：$TargetDir    端口：$Port    干跑(-WhatIf)：$([bool]$WhatIfPreference)"
 Say "=============================================================================="
 
