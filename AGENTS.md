@@ -3,6 +3,17 @@
 **你的任务：把 AIDraw 在这台电脑上装到能出第一张图，然后把成品路径交给用户。**
 用户把这个地址发给你，通常只配一句「帮我装好」——那就是这个任务。
 
+## 第 0 步：先把文件拿到手（按顺序试，别死等一条）
+
+1. `git clone https://github.com/lufei66dang/aidraw-public.git`（最完整。整个仓库约 31 MB，网络慢时可能卡住——卡住不等于失败，重试或换第 2 条）
+2. 仓库页面上方 `Code → Download ZIP`，或直接下 `https://github.com/lufei66dang/aidraw-public/archive/refs/tags/v1.1.1.zip`
+3. 只缺某几个小文件（文档 / 脚本 / json）时，走 API 最稳：
+   `https://api.github.com/repos/lufei66dang/aidraw-public/contents/<仓库内路径>?ref=v1.1.1` 返回 base64，解码落盘即可。
+   **别指望 `raw.githubusercontent.com`**（国内经常解析到不通的 IP，实测连不上）。
+4. `AIDraw.exe` 是 32 MB 的单文件，任何通道断了都要重下并核对：
+   md5 `bfc5da9da4ac5222454c1f5dde90668b`（cmd：`certutil -hashfile AIDraw.exe MD5`）
+5. 你已经在本地目录里操作（用户把仓库拷过来了）→ 跳过本步。
+
 ## 先做判断，别重复装
 
 ```bash
