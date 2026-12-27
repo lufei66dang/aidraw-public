@@ -1,0 +1,66 @@
+{
+  "3": {
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": { "title": "载入底模" },
+    "inputs": {
+      "ckpt_name": "Illustrious-XL-v2.0.safetensors"
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncode",
+    "_meta": { "title": "正向提示词" },
+    "inputs": {
+      "text": "masterpiece, best quality, highres, absurdres, 1girl, solo, smile, looking at viewer, long hair, white dress, simple background",
+      "clip": ["3", 1]
+    }
+  },
+  "7": {
+    "class_type": "CLIPTextEncode",
+    "_meta": { "title": "负向提示词" },
+    "inputs": {
+      "text": "lowres, bad anatomy, bad hands, missing fingers, extra digits, worst quality, low quality, watermark, text",
+      "clip": ["3", 1]
+    }
+  },
+  "5": {
+    "class_type": "EmptyLatentImage",
+    "_meta": { "title": "空潜空间 832x1216" },
+    "inputs": {
+      "width": 832,
+      "height": 1216,
+      "batch_size": 1
+    }
+  },
+  "4": {
+    "class_type": "KSampler",
+    "_meta": { "title": "采样器" },
+    "inputs": {
+      "seed": 20261227,
+      "steps": 25,
+      "cfg": 5.5,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1.0,
+      "model": ["3", 0],
+      "positive": ["6", 0],
+      "negative": ["7", 0],
+      "latent_image": ["5", 0]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "_meta": { "title": "VAE 解码" },
+    "inputs": {
+      "samples": ["4", 0],
+      "vae": ["3", 2]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "_meta": { "title": "保存图像" },
+    "inputs": {
+      "filename_prefix": "AIDraw_smoke_test",
+      "images": ["8", 0]
+    }
+  }
+}

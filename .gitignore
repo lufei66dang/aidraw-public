@@ -1,0 +1,6 @@
+# 运行产物与本机配置不进仓库
+出图/
+_lora归档/
+settings.json
+__pycache__/
+*.pyc

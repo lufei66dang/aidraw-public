@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "说明": "角色 LoRA 档案。程序按「游戏 · 角色名」列在第一页「角色 LoRA」下拉里，选中后自动带上 LoRA 文件、权重和触发词。\n出厂已登记 4 个角色。要提醒一句：这个文件只是「名单」，LoRA 本体得自己放进 ComfyUI 的 models\\loras 目录；角色下拉【不按文件是否存在过滤】，名单里有、目录里没有的条目照样列出来；选中它点生成会弹「以下 LoRA 文件不存在……请移回或从叠加清单移除」并停下，不会白等 ComfyUI 报 400。把对应 .safetensors 放进目录后重启程序即可用。（风格 LoRA 的下拉相反：只列本机真有文件的条目，缺的自动隐藏。）去哪下这些文件见上一层的《LoRA与模型_下载清单.md》。\n字段：file(ComfyUI 的 models\\loras 目录里的文件名，含 .safetensors / .ckpt 后缀) / char(中文显示名) / en(英文名) / game(出自哪个作品) / trigger(触发词，可空) / base(训练底模) / weight(建议权重 0~1) / note(备注)；另有两个可选字段：suppress(这个 LoRA 自带的旧标签，选中它时自动进反向词，逗号分隔)、parts{\"outfit\":…, \"age\":…}(只在第一页选中衣物类 / 体型类预设时才压制的旧词)。\n想加自己的角色：第 4 页「LoRA 档案」里「导入LoRA」，或在下方「单条编辑」区填好点「保存这条修改」；也可以手改本文件后重启程序（改数据不用重新打包 exe）。空数组 = 下拉里只有「（不用角色 LoRA）」，不影响使用。",
+  "loras": [
+    {
+      "file": "Furina_GenshinImpact_Illustrious.safetensors",
+      "char": "芙宁娜",
+      "en": "Furina",
+      "game": "原神",
+      "trigger": "furina_(genshin_impact)",
+      "base": "Illustrious-XL v2.0",
+      "weight": 0.8,
+      "note": "底模对得上（训练用的就是 Illustrious-XL v2）。触发词带括号要原样写，蓝发短发、礼帽造型最稳。"
+    },
+    {
+      "file": "Ganyu_GenshinImpact_Illustrious.safetensors",
+      "char": "甘雨",
+      "en": "Ganyu",
+      "game": "原神",
+      "trigger": "ganyu_(genshin_impact)",
+      "base": "Illustrious-XL v2.0",
+      "weight": 0.8,
+      "note": "同一底模。角与侧发是识别点，配合「镜头·七分身」出全身更好看。"
+    },
+    {
+      "file": "Kafka_HonkaiStarRail_Illustrious.safetensors",
+      "char": "卡芙卡",
+      "en": "Kafka",
+      "game": "崩坏：星穹铁道",
+      "trigger": "kafka_honkai",
+      "base": "Illustrious-XL v2.0",
+      "weight": 0.75,
+      "note": "这个 LoRA 训练用的是 kafka_honkai（不是 booru 的 kafka (honkai: star rail)），别写错。紫色长发 + 墨镜。"
+    },
+    {
+      "file": "Hatsune_Miku_MagicalCure_IllustriousXL.safetensors",
+      "char": "初音未来",
+      "en": "Hatsune Miku",
+      "game": "VOCALOID",
+      "trigger": "hatsune miku",
+      "base": "Illustrious-XL v2.0",
+      "weight": 0.75,
+      "note": "自带一套「魔法护士」服装，想要那套加 hmmcls；只写 hatsune miku 就是普通双马尾。"
+    }
+  ]
+}

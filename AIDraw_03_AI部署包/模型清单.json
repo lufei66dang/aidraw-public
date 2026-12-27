@@ -1,0 +1,164 @@
+{
+  "清单说明": "AIDraw 发售版首次部署所需模型清单。download_models.py 读本文件；--list 查看，--only 选择，必须加 --yes 才会真的下载。",
+  "版本": "1.0",
+  "更新时间": "2026-12-27",
+  "字段说明": {
+    "安装目录": "相对 ComfyUI 根目录的子目录，例如 D:\\ComfyUI\\models\\checkpoints",
+    "镜像候选": "按 priority 从小到大依次尝试；每个候选是一个可直链下载的 URL",
+    "sha256": "校验基准。标注的『校验依据』说明这个值是怎么得到的（本机实测文件 / HuggingFace LFS oid）",
+    "是否必选": "false 表示可选增强，缺失不影响出图，只影响对应预设效果"
+  },
+  "放置规则": {
+    "底模": "models/checkpoints",
+    "LoRA": "models/loras",
+    "注意": "程序里的角色/风格列表按【文件名】引用 LoRA；换名会导致预设失效。若下载得到的文件名与 data/*.json 里的 file 字段不同，应重命名为 data 里的名字，或在程序中重新导入。"
+  },
+  "models": [
+    {
+      "名称": "Illustrious-XL-v2.0",
+      "文件名": "Illustrious-XL-v2.0.safetensors",
+      "类型": "checkpoint",
+      "是否必选": true,
+      "用途": "程序唯一推荐底模。SDXL 架构的二次元/插画强底模，发售版所有预设、提示词、LoRA 都按它调。缺它一定出不了图。",
+      "体积_字节": 6938040674,
+      "体积": "6.94 GB",
+      "sha256": "c2a1a3eaa13d4c107dc7e00c3fe830cab427aa026362740ea094745b3422a331",
+      "校验依据": "本机 D:\\ComfyUI\\models\\checkpoints\\Illustrious-XL-v2.0.safetensors 实测 sha256，与 HuggingFace 官方仓库 LFS oid 完全一致（2026-12-27 复核）",
+      "安装目录": "models/checkpoints",
+      "触发词": "",
+      "推荐权重": null,
+      "镜像候选": [
+        {
+          "priority": 1,
+          "站点": "hf-mirror.com（国内可达，实测可用）",
+          "url": "https://hf-mirror.com/OnomaAIResearch/Illustrious-XL-v2.0/resolve/main/Illustrious-XL-v2.0.safetensors"
+        },
+        {
+          "priority": 2,
+          "站点": "huggingface.co（官方源，国内实测不通，有代理时可优先）",
+          "url": "https://huggingface.co/OnomaAIResearch/Illustrious-XL-v2.0/resolve/main/Illustrious-XL-v2.0.safetensors"
+        }
+      ],
+      "需要登录": false,
+      "原始页面": "https://huggingface.co/OnomaAIResearch/Illustrious-XL-v2.0",
+      "许可": "CreativeML OpenRAIL-M",
+      "备注": "官方仓库里是 v2.0-STABLE 版；仓库另有 illustrious-xl.ai 宣传页，下载仍走上面的 resolve 直链。禁止把 .part 半截文件当模型用（体积不足 3GB 即为半截）。"
+    },
+    {
+      "名称": "AddMicroDetails 微观细节增强",
+      "文件名": "AddMicroDetails_Illustrious_v6.safetensors",
+      "类型": "lora",
+      "是否必选": true,
+      "用途": "画质类。补小细节（发丝、花纹、饰品、材质），对低步数成图尤其有用。发布版 style_loras.json 里的『微观细节增强』就是它。",
+      "体积_字节": 228470756,
+      "体积": "228 MB",
+      "sha256": "ce12af9c5e510a745618f76f1197c5776cd283e5dddd707fc0371afd940b4454",
+      "校验依据": "本机 D:\\ComfyUI\\models\\loras\\AddMicroDetails_Illustrious_v6.safetensors 实测 sha256，与 HuggingFace 仓库 LFS oid 完全一致（2026-12-27 复核）",
+      "安装目录": "models/loras",
+      "触发词": "addmicrodetails",
+      "推荐权重": "0.4~0.8（默认 0.6；过高会过锐、塑料感）",
+      "镜像候选": [
+        {
+          "priority": 1,
+          "站点": "hf-mirror.com",
+          "url": "https://hf-mirror.com/unholydesiresstudio/AddMicroDetails_Illustrious_v6/resolve/main/AddMicroDetails_Illustrious_v6.safetensors"
+        },
+        {
+          "priority": 2,
+          "站点": "huggingface.co",
+          "url": "https://huggingface.co/unholydesiresstudio/AddMicroDetails_Illustrious_v6/resolve/main/AddMicroDetails_Illustrious_v6.safetensors"
+        }
+      ],
+      "需要登录": false,
+      "原始页面": "https://huggingface.co/unholydesiresstudio/AddMicroDetails_Illustrious_v6",
+      "许可": "未明确标注（作者页 https://civitai.com/user/UnholyDesiresStudio ）",
+      "备注": "训练参数 modelspec.architecture=stable-diffusion-xl-v1-base/lora，网络维度 32，对 Illustrious/SDXL 直接可用。"
+    },
+    {
+      "名称": "748cm 动漫画风",
+      "文件名": "748cmSDXL.safetensors",
+      "类型": "lora",
+      "是否必选": true,
+      "用途": "风格类。干净向的日系动漫画风（人物时装/插画），发布版 style_loras.json 第一条风格就是它。不装也能出图，只是少一种画风。",
+      "体积_字节": 255025442,
+      "体积": "255 MB",
+      "sha256": "85715eb695d5e42cc613ada4b12bb87cbeb1b6ef4f11142bb30774f8f26f261a",
+      "校验依据": "本机 D:\\ComfyUI\\models\\loras\\748cmSDXL.safetensors 实测 sha256，与下面 priority 1 镜像仓库的 LFS oid 完全一致（同一份文件，只是仓库里换了文件名；2026-12-27 复核）",
+      "安装目录": "models/loras",
+      "触发词": "748cmstyle",
+      "推荐权重": "0.6~1.0（发布版预设默认 0.8）",
+      "镜像候选": [
+        {
+          "priority": 1,
+          "站点": "hf-mirror.com（文件名为 748cm-style-for-illustrious-noobai-0.75.safetensors，下载后需改名）",
+          "url": "https://hf-mirror.com/Muapi/748cm-style-for-illustrious-noobai-0.75/resolve/main/748cm-style-for-illustrious-noobai-0.75.safetensors",
+          "落地文件名": "748cmSDXL.safetensors"
+        },
+        {
+          "priority": 2,
+          "站点": "huggingface.co（同上，需改名）",
+          "url": "https://huggingface.co/Muapi/748cm-style-for-illustrious-noobai-0.75/resolve/main/748cm-style-for-illustrious-noobai-0.75.safetensors",
+          "落地文件名": "748cmSDXL.safetensors"
+        },
+        {
+          "priority": 3,
+          "站点": "hf-mirror.com（另一份 Illustrious 版，文件与触发词都不同，不能改名顶替，仅备选）",
+          "url": "https://hf-mirror.com/LyliaEngine/748cm_illu/resolve/main/748cm_illu.safetensors",
+          "落地文件名": "748cm_illu.safetensors",
+          "sha256": "3271a9f82edf555dc349baba61c0ac8bc40ecc42c5b6157d9ce116f953623a54",
+          "体积_字节": 228458116,
+          "备注": "README 里的触发词是 7481llu，与发布版预设里的 748cmstyle 不一致；用它需在程序里重新导入这条风格。"
+        }
+      ],
+      "需要登录": false,
+      "原始页面": "https://civitai.com/models/1404389（作者原发布页，国内直连实测不通，需代理或账号）",
+      "许可": "未明确标注",
+      "备注": "这是『文件名与清单不一致』的典型情况：download_models.py 会按候选里的『落地文件名』自动改名保存，避免程序预设失效。"
+    },
+    {
+      "名称": "Illustrious 画面稳定器 Stabilizer（可选）",
+      "文件名": "illustriousXLv01_stabilizer_v1.198.safetensors",
+      "类型": "lora",
+      "是否必选": false,
+      "用途": "画质类。压坏图率（多手多指、肢体错乱、构图崩），对复杂姿态预设特别有用。没有它程序照常工作。",
+      "体积_字节": 45448508,
+      "体积": "45 MB",
+      "sha256": "c502b406ef9bf74c924637d50d606a13d9bfe2362c00e8b4ba00440ef64acf22",
+      "校验依据": "本机 D:\\ComfyUI\\models\\loras\\illustriousXLv01_stabilizer_v1.198.safetensors 实测 sha256。注意：这是 v1.198 版；HuggingFace 上只找到 v1.7 转载（sha256 不同，属正常版本差异）",
+      "安装目录": "models/loras",
+      "触发词": "",
+      "推荐权重": "0.4~0.7",
+      "镜像候选": [
+        {
+          "priority": 1,
+          "站点": "hf-mirror.com（v1.7 版，文件名/哈希与上面基准不同，下载后请在程序里按实际文件名导入）",
+          "url": "https://hf-mirror.com/ThenarEminence/illustriousStabilizer/resolve/main/illustriousXL_stabilizer_v1.7.safetensors",
+          "落地文件名": "illustriousXL_stabilizer_v1.7.safetensors",
+          "sha256": "1ae641b2d0e46067a39c8d0469f4bd67d347b110ca5c7b7a17ba386d48df1113",
+          "体积_字节": 42861436,
+          "备注": "仓库无 README，来源为第三方转载，可信度低于上面三条。"
+        },
+        {
+          "priority": 2,
+          "站点": "civitai.com（原作者页，需登录；国内直连实测不通）",
+          "url": "",
+          "备注": "需要 token 的情况：到 civitai 登录 → 账号设置生成 API Key → 用 --civitai-token 传入，或让 AI 把 URL 交给用户在浏览器里手动下载。"
+        }
+      ],
+      "需要登录": false,
+      "原始页面": "https://civitai.com/（原作者页，国内直连实测不通；civitai 下载需登录，可在账号设置生成 API Key 后用 --civitai-token 传入）",
+      "许可": "未明确标注",
+      "备注": "hf-mirror 上只有 v1.7 转载版（哈希、文件名都与上面基准不同，脚本会按候选的落地名和哈希单独校验）。拿不到 v1.198 就跳过这条，不要让 AI 用哈希不明的替代品顶替。"
+    }
+  ],
+  "环境事实_2026-12-27实测": {
+    "基准机器": "Windows 10 (10.0.19045) / RTX 4060 Ti 8GB / ComfyUI v0.44.0 / Python 3.13.1 / torch 2.14.1+cu126",
+    "ComfyUI 最新版": "v0.50.0（2026-12-23 发布，GitHub API 实测）",
+    "github.com": "直连不稳定（实测时有时无）；api.github.com 可达；gh-proxy.com 可用作克隆代理",
+    "huggingface.co": "实测不通（连接失败）",
+    "hf-mirror.com": "实测可用",
+    "civitai.com": "实测不通（API 连接失败）",
+    "pip镜像": "清华 pypi.tuna.tsinghua.edu.cn 实测连不上；阿里 mirrors.aliyun.com 可用；ustc 返回 403。install_comfyui.ps1 会先探测再选",
+    "download.pytorch.org": "实测可用"
+  }
+}

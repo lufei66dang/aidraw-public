@@ -1,0 +1,12 @@
+# AI 绘图工作台 —— 依赖清单
+# 安装命令： python -m pip install -r requirements.txt
+#
+# 说明：
+# 1) tkinter 是 Python 自带的图形库，不需要（也不能）用 pip 安装。
+#    Windows 版 Python 安装包默认含 tkinter；若报 No module named 'tkinter'，
+#    请重新运行 Python 安装程序并勾选 tcl/tk and IDLE。
+# 2) 下面两个包缺了程序也能开，只是功能受限：
+#    - Pillow       缺失时「图片预览」显示不出来，出图本身不受影响
+#    - tkinterdnd2  缺失时不能把文件拖进窗口，改用「导入」按钮即可
+Pillow>=9.0
+tkinterdnd2>=0.3.0

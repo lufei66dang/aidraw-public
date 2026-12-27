@@ -1,0 +1,161 @@
+{
+  "version": 2,
+  "说明": "提示词预设组：一行套完 = 若干预设行 + LoRA 叠加清单 + 手打词。presets 里每条只记 name / group / tier（tier：0=普通 1=强（推荐） 2=最强），套用时按当前预设库的 name 查回完整内容；stack 是 LoRA 叠加清单（kind=style 或 char，file 必须真实存在于 ComfyUI 的 models\\loras 下，没有就把这一段留空）；extra_pos / extra_neg 是手打的表头词与底线负向词。这个文件通常由程序维护：第一页拼好一套后点「存为组」。手动编辑请保持 JSON 格式。",
+  "groups": [
+    {
+      "name": "标准美",
+      "presets": [
+        {
+          "name": "白衬衫",
+          "group": "上衣·常规",
+          "tier": 1
+        },
+        {
+          "name": "百褶裙",
+          "group": "下装·常规",
+          "tier": 1
+        },
+        {
+          "name": "微笑",
+          "group": "表情·常规",
+          "tier": 1
+        }
+      ],
+      "stack": [],
+      "extra_pos": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, solo, full body",
+      "extra_neg": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, text, watermark, signature, multiple girls, crowd, extra person",
+      "tier": 1,
+      "created": "2026-12-27 10:36"
+    },
+    {
+      "name": "日常街拍",
+      "presets": [
+        {
+          "name": "都会·街道",
+          "group": "场景·背景",
+          "tier": 1
+        },
+        {
+          "name": "回眸",
+          "group": "动作·常规",
+          "tier": 1
+        },
+        {
+          "name": "卫衣",
+          "group": "上衣·常规",
+          "tier": 1
+        },
+        {
+          "name": "牛仔裤",
+          "group": "下装·常规",
+          "tier": 1
+        },
+        {
+          "name": "白色运动鞋",
+          "group": "鞋子·常规",
+          "tier": 1
+        },
+        {
+          "name": "镜头·七分身",
+          "group": "视角·镜头",
+          "tier": 1
+        },
+        {
+          "name": "微笑",
+          "group": "表情·常规",
+          "tier": 1
+        },
+        {
+          "name": "人数·只有一人",
+          "group": "人数",
+          "tier": 1
+        }
+      ],
+      "stack": [],
+      "extra_pos": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, solo, full body",
+      "extra_neg": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, text, watermark, signature, multiple girls, crowd, extra person",
+      "tier": 1,
+      "created": "2026-12-27 10:36"
+    },
+    {
+      "name": "逆光氛围",
+      "presets": [
+        {
+          "name": "自然·夕阳下",
+          "group": "场景·背景",
+          "tier": 1
+        },
+        {
+          "name": "光影·逆光剪影",
+          "group": "光影·氛围",
+          "tier": 1
+        },
+        {
+          "name": "撩发站姿",
+          "group": "动作·常规",
+          "tier": 1
+        },
+        {
+          "name": "闭眼安详",
+          "group": "表情·常规",
+          "tier": 1
+        },
+        {
+          "name": "毛衣",
+          "group": "上衣·常规",
+          "tier": 1
+        },
+        {
+          "name": "上半身特写",
+          "group": "视角·镜头",
+          "tier": 1
+        }
+      ],
+      "stack": [],
+      "extra_pos": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, solo, full body",
+      "extra_neg": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, text, watermark, signature, multiple girls, crowd, extra person",
+      "tier": 1,
+      "created": "2026-12-27 10:36"
+    },
+    {
+      "name": "棚拍质感",
+      "presets": [
+        {
+          "name": "场景·摄影棚",
+          "group": "场景·背景",
+          "tier": 1
+        },
+        {
+          "name": "光影·柔和窗光",
+          "group": "光影·氛围",
+          "tier": 1
+        },
+        {
+          "name": "侧身站",
+          "group": "动作·常规",
+          "tier": 1
+        },
+        {
+          "name": "平静无表情",
+          "group": "表情·常规",
+          "tier": 1
+        },
+        {
+          "name": "高领毛衣",
+          "group": "上衣·常规",
+          "tier": 1
+        },
+        {
+          "name": "身材·苗条",
+          "group": "体型",
+          "tier": 1
+        }
+      ],
+      "stack": [],
+      "extra_pos": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, solo, full body",
+      "extra_neg": "lowres, worst quality, low quality, bad anatomy, bad hands, missing fingers, extra digits, text, watermark, signature, multiple girls, crowd, extra person",
+      "tier": 1,
+      "created": "2026-12-27 10:36"
+    }
+  ]
+}

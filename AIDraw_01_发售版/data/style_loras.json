@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "说明": "风格 / 画质 LoRA 档案，列在第一页「风格 LoRA」下拉里。出厂已登记 13 条，覆盖平涂动画、细节增强、布光、赛博朋克、厚涂等方向；每条的 note 写了它的训练底模和建议权重的原因。\n和角色档案一样：这里只是名单，LoRA 本体要放进 ComfyUI 的 models\\loras 才会出现在下拉里，缺文件的条目自动隐藏、不报错。不想用某条就直接把那一整段 { } 删掉再重启，或用第 4 页删（会先归档到 _lora归档，不硬删）。\n字段：name(界面中文显示名) / file(models\\loras 里的文件名) / trigger(触发词，选中自动进正向词，可空) / weight(推荐权重，选中自动填、可改) / note(说明)。\n角色类 LoRA 请登记在 character_loras.json，不要重复写在这里。空数组 = 这个下拉没有候选，不影响程序启动。改完本文件重启程序即生效，不必重新打包。",
+  "styles": [
+    {
+      "name": "日系动画截图风",
+      "file": "anime_screencap-IllustriousV2.safetensors",
+      "trigger": "anime screencap, anime coloring",
+      "weight": 0.7,
+      "note": "底模就是 Illustrious-XL v2.0，最对版的一个；像动画截帧的平涂感。"
+    },
+    {
+      "name": "微细节增强",
+      "file": "AddMicroDetails_Illustrious_v6.safetensors",
+      "trigger": "addmicrodetails",
+      "weight": 0.6,
+      "note": "只加细节不换画风，和任何风格 LoRA 都能叠。底模 Illustrious-XL v2.0。"
+    },
+    {
+      "name": "审美杰作画质",
+      "file": "Quality_AestheticMasterpiece_v1_Illustrious.safetensors",
+      "trigger": "very aesthetic",
+      "weight": 0.5,
+      "note": "画质补丁。别和下面的「平滑细节强化」同时开满，权重各留一半更稳。"
+    },
+    {
+      "name": "BSS 细节增强",
+      "file": "Quality_BSS_DetailEnhancer_v3_Illustrious.safetensors",
+      "trigger": "",
+      "weight": 0.7,
+      "note": "不需要触发词的纯权重增强，文件只有 17 MB，最先下这个最划算。"
+    },
+    {
+      "name": "平滑细节强化",
+      "file": "Quality_SmoothDetailerBooster_v1_Illustrious.safetensors",
+      "trigger": "",
+      "weight": 0.4,
+      "note": "SDXL 系训的通用增强，权重压到 0.4 左右，开高容易油腻。"
+    },
+    {
+      "name": "柔和打光增强",
+      "file": "Smooth_Lighting_Enhancer.safetensors",
+      "trigger": "",
+      "weight": 0.45,
+      "note": "补光用，让皮肤与背景过渡更柔；和「戏剧光影」二选一。"
+    },
+    {
+      "name": "戏剧光影",
+      "file": "S1 Dramatic Lighting Illustrious_V2.safetensors",
+      "trigger": "s1_dram",
+      "weight": 0.6,
+      "note": "强对比布光，配预设「光影·逆光剪影」很出片。底模 Illustrious-XL v2.0。"
+    },
+    {
+      "name": "赛博朋克场景风",
+      "file": "ck-nc-cyberpunk-IL-000011_2771204.safetensors",
+      "trigger": "cknc",
+      "weight": 0.65,
+      "note": "霓虹、机械、都市夜景向。配预设「都会·夜景霓虹」「幻想·赛博朋克」。"
+    },
+    {
+      "name": "复古科幻插画风",
+      "file": "retro_scifi_artstyle_illustriousXL-000021.safetensors",
+      "trigger": "retro_artstyle",
+      "weight": 0.6,
+      "note": "80 年代科幻海报质感，线条硬、色块大。"
+    },
+    {
+      "name": "748 平面插画风",
+      "file": "748cmSDXL.safetensors",
+      "trigger": "748cmstyle",
+      "weight": 0.55,
+      "note": "画风很强，但底模是 noobAI XL 系（和 Illustrious 同族不同源），建议 0.5~0.7，开满会糊。"
+    },
+    {
+      "name": "厚涂USNR风",
+      "file": "USNR_STYLE_ILL_V1_lokr3-000024.safetensors",
+      "trigger": "usnr",
+      "weight": 0.6,
+      "note": "半厚涂插画。文件 874 MB 偏大，下不动可以直接删掉这条登记，不影响其它功能。"
+    },
+    {
+      "name": "彩色线稿草图风",
+      "file": "EVA_v2_illustriousXL.safetensors",
+      "trigger": "color trace",
+      "weight": 0.6,
+      "note": "想要「草稿 / 色线稿」效果用这个，14 MB 很小。"
+    },
+    {
+      "name": "画面稳定器",
+      "file": "illustriousXLv01_stabilizer_v1.198.safetensors",
+      "trigger": "",
+      "weight": 0.3,
+      "note": "救崩坏画面用（手指、肢体结构乱）：权重别超 0.5，也无需触发词。"
+    }
+  ]
+}

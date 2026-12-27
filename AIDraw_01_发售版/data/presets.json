@@ -1,0 +1,1621 @@
+{
+  "version": 2,
+  "说明": "提示词预设库（公开发售版出厂库）。一条预设 = 一组固定的正向 + 反向提示词，第一页「提示词预设」下拉按分组一键套用。字段：name(预设名) / group(分组) / positive(正向提示词) / negative(反向提示词) / drop(可选，选中这条时要从正向框拿掉的旧词，逗号分隔)。这一份是出厂自带的常规库，可以直接用，也可以删改；想加自己的词就在第五页「新建预设」，或把别人分享的 .json / .md 拖进窗口导入。存盘后重启程序生效，务必保持 JSON 格式、presets 保持数组。",
+  "presets": [
+    {
+      "name": "跪姿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (kneeling:1.3), (seiza:1.2), (hands on thighs:1.2), (back straight:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "站立",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (standing:1.2), (contrapposto:1.2), (one hand on hip:1.1), (legs crossed:1.1), (body tilted:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "坐姿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (sitting:1.2), (sitting on chair:1.1), (legs crossed:1.2), (hands on lap:1.1), (leaning back:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "侧卧",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from side, looking at viewer, (lying on side:1.2), (one leg bent:1.2), (one leg straight:1.1), (hand on hip:1.1), (body curved:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "靠墙站",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (leaning against wall:1.3), (one leg bent:1.2), (foot on wall:1.1), (arms crossed:1.1), (body relaxed:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "单腿站立",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (standing on one leg:1.3), (one leg raised:1.2), (arms outstretched:1.1), (balancing:1.1), (body stretched:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "扭转",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (twisting body:1.3), (torso turned:1.2), (hips facing forward:1.1), (S-curve:1.2), (one hand on waist:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "回眸",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), upper body, from behind, looking back, (looking back over shoulder:1.3), (turning head:1.2), (body facing away:1.1), (hair flowing:1.1), (neck line:1.1), (one hand on shoulder:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "侧身站",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from side, looking at viewer, (standing:1.2), (side profile:1.3), (body turned sideways:1.2), (S-curve:1.2), (one hand on hip:1.1), (legs crossed:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "俯身",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking up, (leaning forward:1.3), (bending forward:1.2), (hands on knees:1.2), (body curved:1.1), (looking up at viewer:1.2), (hair falling forward:1.1), (depth of field:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "仰头",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), upper body, portrait, from front, looking up, (head tilted back:1.3), (neck stretched:1.2), (chin up:1.1), (throat exposed:1.1), (hair falling back:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "弯腰系鞋带",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from side, looking down, (bending over:1.3), (tying shoelace:1.2), (one knee bent:1.1), (hands reaching down:1.1), (hair falling forward:1.1), (body curved:1.1), (depth of field:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "伸懒腰",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (stretching:1.3), (arms above head:1.2), (body arched:1.2), (standing on tiptoes:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "坐姿翘腿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (sitting:1.2), (sitting on chair:1.1), (legs crossed:1.3), (one leg over other:1.2), (hands on lap:1.1), (leaning back:1.1), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "躺姿伸腿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from above, looking up, (lying on back:1.2), (one leg raised:1.2), (leg stretched up:1.1), (arms at sides:1.1), (body relaxed:1.1), (depth of field:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "蹲姿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking up, (squatting:1.3), (crouching:1.2), (knees bent:1.2), (hands on knees:1.1), (looking up at viewer:1.2), (body compact:1.1), (depth of field:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "踮脚伸手",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from behind, looking up, (standing on tiptoes:1.3), (reaching up:1.2), (arms above head:1.2), (body stretched:1.2), (fingers reaching:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "倚靠",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (leaning on railing:1.3), (arms resting on railing:1.2), (body relaxed:1.1), (one leg crossed:1.1), (looking into distance:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "转身瞬间",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (turning around:1.3), (mid-turn:1.2), (hair flowing:1.2), (skirt flaring:1.1), (motion blur:1.1), (dynamic pose:1.2)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "抱膝坐",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (sitting:1.2), (hugging own knees:1.3), (knees up:1.2), (arms around legs:1.2), (body compact:1.1), (chin on knees:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "趴桌",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), upper body, from side, looking at viewer, (lying on desk:1.3), (arms folded:1.2), (head resting on arms:1.2), (body relaxed:1.1), (looking at viewer:1.1), (sunlight through window:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "回头挥手",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from behind, looking back, (walking away:1.2), (looking back over shoulder:1.3), (waving hand:1.2), (one hand raised:1.1), (hair flowing:1.1), (dynamic pose:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "叉腰挺身",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (standing:1.2), (hands on hips:1.3), (contrapposto:1.2), (arched back:1.1), (chest out:1.1), (thin waist:1.1), (wide hips:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "桥式下腰",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from side, looking at viewer, (backbend:1.4), (gymnastics:1.2), (arched back:1.3), (flexible:1.1), (arms up:1.0), barefoot",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "坐姿前倾",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (sitting:1.2), (leaning forward:1.3), (elbows on knees:1.2), (knees together:1.1), sitting on chair",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "W坐",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (wariza:1.4), (sitting on floor:1.1), (hands on floor:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "双手抱头站姿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (standing:1.2), (arms behind head:1.3), (elbows up:1.1), (arched back:1.2), (chest out:1.1), (contrapposto:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "桌沿坐",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (sitting on desk:1.3), (legs dangling:1.1), (leaning back:1.1), (palms on desk behind:1.1), (knees together:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "蹲姿前倾",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (squatting:1.3), (leaning forward:1.2), (hands together between knees:1.1), (knees apart:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "侧身伸展",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (standing:1.1), (side stretch:1.3), (arm up:1.2), (bent sideways:1.1), (contrapposto:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "撩发站姿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, from front, looking at viewer, (standing:1.2), (hand in own hair:1.2), (arm raised:1.1), (head tilt:1.0), (contrapposto:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 宽松毛衣",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (oversized sweater:1.2), (off-shoulder sweater:1.0), (long sleeves:1.0), (thighhighs:1.0), (bare legs:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 针织开衫百褶裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (cardigan:1.2), (white blouse:1.0), (pleated skirt:1.1), (knee socks:1.0), (loafers:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 衬衫领带",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (white shirt:1.2), (necktie:1.1), (dress shirt:1.0), (slacks:1.1), (belt:1.0), (high heels:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 运动内衣瑜伽裤",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (sports bra:1.2), (yoga pants:1.2), (leggings:1.1), (sneakers:1.0), (exposed midriff:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 牛仔背带裤",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (overalls:1.3), (denim overalls:1.1), (white t-shirt:1.1), (sneakers:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 皮夹克紧身裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (leather jacket:1.2), (black jacket:1.1), (tight dress:1.1), (tights:1.0), (ankle boots:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 卫衣百褶裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (hoodie:1.2), (pleated skirt:1.1), (thighhighs:1.0), (sneakers:1.0), (hands in pockets:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 长开衫吊带",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (long cardigan:1.2), (open cardigan:1.0), (camisole:1.1), (skinny jeans:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 碎花吊带裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (sundress:1.2), (floral print:1.1), (thin straps:1.0), (sandals:1.0), (sun hat:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character"
+    },
+    {
+      "name": "常服 · 露脐上衣牛仔裤",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (crop top:1.2), (exposed midriff:1.1), (jeans:1.1), (high-waisted bottom:1.0), (sneakers:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 呢子大衣围巾",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (wool coat:1.2), (long coat:1.1), (scarf:1.1), (tights:1.0), (boots:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 和服浴衣",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (kimono:1.2), (yukata:1.2), (obi:1.1), (floral print:1.0), (sandals:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character"
+    },
+    {
+      "name": "常服 · 背带裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (jumper skirt:1.2), (white blouse:1.1), (pleated skirt:1.0), (knee socks:1.0), (loafers:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 缎面衬衫阔腿裤",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), full body, standing, looking at viewer, (satin blouse:1.2), (dress pants:1.1), (belt:1.0), (high heels:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "上半身特写",
+      "group": "视角·镜头",
+      "positive": "upper body, portrait, close-up, from front, (detailed face:1.2), (detailed eyes:1.1), (detailed hair:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "面部特写",
+      "group": "视角·镜头",
+      "positive": "portrait, close-up, face focus, from front, (detailed face:1.3), (detailed eyes:1.2), (detailed lips:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "低角度仰拍",
+      "group": "视角·镜头",
+      "positive": "full body, from below, low angle, (dynamic angle:1.3), (tall perspective:1.2), (full body visible:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "高角度俯拍",
+      "group": "视角·镜头",
+      "positive": "full body, from above, high angle, looking up, (looking up at viewer:1.2), (top-down view:1.2), (dynamic angle:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "背影",
+      "group": "视角·镜头",
+      "positive": "full body, from behind, (back view:1.3), (rear view:1.2), (hair from behind:1.1), (full body visible:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "侧脸",
+      "group": "视角·镜头",
+      "positive": "upper body, portrait, from side, (profile:1.4), (side profile:1.3), (turning head:1.1), (detailed face:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "腿部特写",
+      "group": "视角·镜头",
+      "positive": "lower body, close-up, from side, (legs:1.3), (thighs:1.2), (knees:1.1), (leg focus:1.2), (detailed legs:1.1), (bare legs:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "腰臀特写",
+      "group": "视角·镜头",
+      "positive": "lower body, close-up, from behind, (waist:1.3), (hips:1.3), (back:1.1), (hip focus:1.2), (detailed back:1.1), (lower body focus:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "过肩视角",
+      "group": "视角·镜头",
+      "positive": "upper body, from behind, over shoulder, (over shoulder:1.4), (shoulder focus:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "单膝跪地",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from side, looking at viewer, (kneeling:1.2), (one knee on ground:1.3), (one knee up:1.2), (hands on knee:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "抬腿靠墙",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from side, looking at viewer, (standing:1.1), (one leg up:1.3), (foot against wall:1.2), (hand on wall:1.1), (body stretched:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "张开双臂",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from front, looking at viewer, (standing:1.1), (outstretched arms:1.4), (arms spread:1.2), (open hands:1.1), (body open:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "枕手仰卧",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from above, looking up, (lying on back:1.2), (hands behind head:1.3), (arms bent:1.1), (body relaxed:1.1), (legs together:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "地面坐姿伸腿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from side, looking at viewer, (sitting on floor:1.3), (legs extended:1.3), (legs together:1.1), (hands on floor:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "回眸蹲姿",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from behind, looking back, (squatting:1.3), (looking back over shoulder:1.2), (turning head:1.1), (knees bent:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "双手背后站",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from front, looking at viewer, (standing:1.1), (arms behind back:1.3), (hands clasped:1.1), (chest out:1.1), (upright posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "交叉腿站立",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from front, looking at viewer, (standing:1.2), (crossed legs:1.3), (legs crossed at ankle:1.1), (hands on hips:1.0), (elegant posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "单腿后抬",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from side, looking at viewer, (standing on one leg:1.3), (leg raised behind:1.2), (arms out for balance:1.1), (body arched:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "侧身坐椅子",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from side, looking at viewer, (sitting:1.2), (chair:1.1), (crossed legs:1.2), (side profile:1.1), (one hand on thigh:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "撑伞",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, upper body, from side, looking at viewer, (holding umbrella:1.3), (umbrella:1.2), (one hand holding:1.1), (arm raised:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "跑动",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from side, looking at viewer, (running:1.4), (motion blur:1.1), (floating hair:1.2), (dynamic pose:1.2), (arms swinging:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "招手",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, upper body, from front, looking at viewer, (waving:1.3), (hand up:1.1), (one arm raised:1.2), (detailed hand:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "抱抱枕",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from front, looking at viewer, (sitting:1.1), (hugging object:1.3), (pillow:1.2), (holding pillow:1.2), (arms around object:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "低头看书",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, upper body, from side, looking down, (reading:1.3), (book:1.2), (holding book:1.2), (sitting:1.1), (head down:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "喝饮料",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, upper body, from front, looking at viewer, (drinking:1.3), (holding cup:1.2), (straw:1.1), (hand near face:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "双手抱臂",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, upper body, from front, looking at viewer, (arms crossed:1.4), (standing:1.1), (chest out:1.1), (upright posture:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "跳跃",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from below, looking at viewer, (jumping:1.4), (in air:1.2), (arms raised:1.2), (dynamic pose:1.2), (legs bent:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "风吹头发",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, upper body, from front, looking at viewer, (wind:1.4), (floating hair:1.3), (hair blowing:1.2), (detailed hair:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, fused face, fused hands, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 水手服",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (serafuku:1.4), (sailor collar:1.2), (pleated skirt:1.1), (neckerchief:1.0), (knee socks:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · JK制服百褶裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (school uniform:1.3), (blazer:1.2), (pleated skirt:1.2), (loafers:1.0), (knee socks:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · OL西装套裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (office lady:1.3), (business suit:1.2), (pencil skirt:1.1), (white blouse:1.1), (high heels:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 白大褂",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (labcoat:1.4), (white coat:1.2), (name tag:1.0), (shirt:1.0), (pants:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 婚纱",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (wedding dress:1.4), (bridal veil:1.2), (white dress:1.1), (lace:1.0), (long skirt:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 汉服",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (hanfu:1.4), (long sleeves:1.1), (wide sleeves:1.1), (sash:1.0), (traditional clothes:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 哥特蓬裙装",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (gothic lolita:1.4), (frilled dress:1.2), (black dress:1.1), (petticoat:1.0), (bonnet:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 女巫装",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (witch hat:1.3), (witch costume:1.3), (black dress:1.1), (cape:1.0), (boots:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 啦啦队服",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (cheerleader:1.4), (cheerleader uniform:1.2), (pleated skirt:1.0), (sneakers:1.0), (pom pom:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 运动套装",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (track suit:1.4), (jersey:1.1), (sneakers:1.0), (zipper:1.0), (long sleeves:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 道服",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (martial arts uniform:1.3), (gi:1.2), (white belt:1.0), (barefoot:1.0), (loose clothes:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 连体裤",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (jumpsuit:1.4), (belt:1.0), (high heels:1.0), (long legs:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 吊带长裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (slip dress:1.3), (long dress:1.3), (thin straps:1.1), (sandals:1.0), (flowing skirt:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "常服 · 针织连衣裙",
+      "group": "衣物·常服",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, standing, looking at viewer, (knit dress:1.4), (long sleeves:1.1), (turtleneck:1.0), (boots:1.0), (tight clothes:1.0)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "微笑",
+      "group": "表情·常规",
+      "positive": "(smile:1.2), light smile, closed mouth",
+      "negative": "crying, tears"
+    },
+    {
+      "name": "开口笑",
+      "group": "表情·常规",
+      "positive": "(grin:1.2), open mouth, teeth",
+      "negative": "closed mouth, crying"
+    },
+    {
+      "name": "大笑",
+      "group": "表情·常规",
+      "positive": "(laughing:1.3), open mouth, teeth",
+      "negative": "closed mouth, expressionless"
+    },
+    {
+      "name": "平静无表情",
+      "group": "表情·常规",
+      "positive": "(expressionless:1.3), closed mouth",
+      "negative": "smile, laughing, open mouth"
+    },
+    {
+      "name": "害羞脸红",
+      "group": "表情·常规",
+      "positive": "(blush:1.3), embarrassed, (looking away:1.1)",
+      "negative": "expressionless, angry"
+    },
+    {
+      "name": "惊讶",
+      "group": "表情·常规",
+      "positive": "(surprised:1.3), wide-eyed, open mouth",
+      "negative": "expressionless, smile"
+    },
+    {
+      "name": "生气",
+      "group": "表情·常规",
+      "positive": "(angry:1.3), (frown:1.2), furrowed brow",
+      "negative": "smile, laughing"
+    },
+    {
+      "name": "疑惑",
+      "group": "表情·常规",
+      "positive": "(confused:1.3), (wavy mouth:1.2), (sweatdrop:1.1)",
+      "negative": "smile, angry"
+    },
+    {
+      "name": "闭眼安详",
+      "group": "表情·常规",
+      "positive": "(closed eyes:1.3), light smile",
+      "negative": "open mouth, crying, wide-eyed"
+    },
+    {
+      "name": "单眼眨眼",
+      "group": "表情·常规",
+      "positive": "(wink:1.3), one eye closed, smile",
+      "negative": "closed eyes"
+    },
+    {
+      "name": "伤心含泪",
+      "group": "表情·常规",
+      "positive": "(sad:1.3), (tearing up:1.2), tears, frown",
+      "negative": "smile, laughing"
+    },
+    {
+      "name": "困倦",
+      "group": "表情·常规",
+      "positive": "(sleepy:1.3), half-closed eyes, (yawning:1.1)",
+      "negative": "wide-eyed, surprised"
+    },
+    {
+      "name": "得意",
+      "group": "表情·常规",
+      "positive": "(smug:1.3), proud, (half-closed eyes:1.1)",
+      "negative": "sad, embarrassed"
+    },
+    {
+      "name": "调皮吐舌",
+      "group": "表情·常规",
+      "positive": "(tongue out:1.3), open mouth, (wink:1.1)",
+      "negative": "closed mouth, expressionless"
+    },
+    {
+      "name": "鼓脸不满",
+      "group": "表情·常规",
+      "positive": "(puffy cheeks:1.3), (pout:1.2), (angry:1.1), closed mouth",
+      "negative": "smile, open mouth, laughing"
+    },
+    {
+      "name": "温柔注视",
+      "group": "表情·常规",
+      "positive": "(eye contact:1.2), (looking at viewer:1.1), light smile, closed mouth",
+      "negative": "angry, frown"
+    },
+    {
+      "name": "不屑",
+      "group": "表情·常规",
+      "positive": "(scowl:1.2), (unimpressed:1.2), (looking down on viewer:1.1), (side glance:1.1)",
+      "negative": "smile, surprised"
+    },
+    {
+      "name": "期待闪亮眼神",
+      "group": "表情·常规",
+      "positive": "(sparkle:1.3), (star-shaped pupils:1.2), (excited:1.2), open mouth",
+      "negative": "expressionless, sad"
+    },
+    {
+      "name": "万能底模 · 正脸半身",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), upper body, from front, looking at viewer, (standing:1.1), (arms at sides:1.1), (body visible:1.2), (full body visible:1.1), (clear silhouette:1.1), (simple background:1.3), (white background:1.2), (clean background:1.1), (detailed face:1.1), (detailed eyes:1.1)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, cropped legs, cropped head, out of frame, busy background, cluttered background, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, 1boy, male, man"
+    },
+    {
+      "name": "开心眯眼",
+      "group": "表情·常规",
+      "positive": "(happy:1.3), (^_^:1.2), smile",
+      "negative": "crying, frown"
+    },
+    {
+      "name": "苦笑",
+      "group": "表情·常规",
+      "positive": "(wry smile:1.3), (awkward smile:1.2), (sweatdrop:1.1)",
+      "negative": "laughing, expressionless"
+    },
+    {
+      "name": "放声哭泣",
+      "group": "表情·常规",
+      "positive": "(crying:1.3), (streaming tears:1.2), tears, (sad:1.2)",
+      "negative": "smile, laughing"
+    },
+    {
+      "name": "恐惧害怕",
+      "group": "表情·常规",
+      "positive": "(scared:1.3), (fear:1.2), (wide-eyed:1.2), (trembling:1.1)",
+      "negative": "smile, expressionless"
+    },
+    {
+      "name": "咬牙切齿",
+      "group": "表情·常规",
+      "positive": "(gritted teeth:1.3), (angry:1.2), (furrowed brow:1.1), (glaring:1.1)",
+      "negative": "smile, laughing"
+    },
+    {
+      "name": "失落沮丧",
+      "group": "表情·常规",
+      "positive": "(depressed:1.3), (sad:1.2), (downcast eyes:1.1), (empty eyes:1.1)",
+      "negative": "smile, happy"
+    },
+    {
+      "name": "嫌弃厌恶",
+      "group": "表情·常规",
+      "positive": "(disgusted:1.3), (frown:1.1), (looking away:1.1)",
+      "negative": "smile, happy"
+    },
+    {
+      "name": "茫然发呆",
+      "group": "表情·常规",
+      "positive": "(dazed:1.3), (blank stare:1.2)",
+      "negative": "surprised, angry"
+    },
+    {
+      "name": "偷笑",
+      "group": "表情·常规",
+      "positive": "(hand over own mouth:1.3), (laughing:1.1), (smile:1.1)",
+      "negative": "expressionless, sad"
+    },
+    {
+      "name": "认真严肃",
+      "group": "表情·常规",
+      "positive": "(serious:1.3), (closed mouth:1.1), (looking at viewer:1.1)",
+      "negative": "smile, laughing"
+    },
+    {
+      "name": "沉思",
+      "group": "表情·常规",
+      "positive": "(thinking:1.3), (hand on own chin:1.2), (looking up:1.1)",
+      "negative": "open mouth, laughing"
+    },
+    {
+      "name": "委屈撇嘴",
+      "group": "表情·常规",
+      "positive": "(pout:1.3), (wavy mouth:1.2), (tearing up:1.1)",
+      "negative": "smile, laughing"
+    },
+    {
+      "name": "充满决心",
+      "group": "表情·常规",
+      "positive": "(determined:1.3), (serious:1.1), (closed mouth:1.1)",
+      "negative": "scared, crying"
+    },
+    {
+      "name": "白衬衫",
+      "group": "上衣·常规",
+      "positive": "white shirt, collared shirt, (buttoned-up:1.1), long sleeves",
+      "negative": "t-shirt, dress"
+    },
+    {
+      "name": "条纹衬衫",
+      "group": "上衣·常规",
+      "positive": "(striped shirt:1.3), (vertical-striped shirt:1.1), collared shirt, long sleeves",
+      "negative": "plain shirt, dress"
+    },
+    {
+      "name": "白色T恤",
+      "group": "上衣·常规",
+      "positive": "(white t-shirt:1.3), (t-shirt:1.2), short sleeves, crew neck",
+      "negative": "collared shirt, dress"
+    },
+    {
+      "name": "印花T恤",
+      "group": "上衣·常规",
+      "positive": "(print t-shirt:1.3), (t-shirt:1.2), short sleeves, (graphic print:1.1)",
+      "negative": "plain shirt, dress"
+    },
+    {
+      "name": "毛衣",
+      "group": "上衣·常规",
+      "positive": "(sweater:1.3), long sleeves, (ribbed sweater:1.1)",
+      "negative": "short sleeves, dress"
+    },
+    {
+      "name": "高领毛衣",
+      "group": "上衣·常规",
+      "positive": "(turtleneck sweater:1.3), (turtleneck:1.2), long sleeves",
+      "negative": "crew neck, short sleeves"
+    },
+    {
+      "name": "卫衣",
+      "group": "上衣·常规",
+      "positive": "(hoodie:1.3), (hood down:1.2), long sleeves",
+      "negative": "collared shirt, dress"
+    },
+    {
+      "name": "针织开衫",
+      "group": "上衣·常规",
+      "positive": "(cardigan:1.3), long sleeves, (open clothes:1.1)",
+      "negative": "buttoned-up, dress"
+    },
+    {
+      "name": "吊带背心",
+      "group": "上衣·常规",
+      "positive": "(tank top:1.3), sleeveless, (bare shoulders:1.1)",
+      "negative": "long sleeves, dress"
+    },
+    {
+      "name": "细吊带背心",
+      "group": "上衣·常规",
+      "positive": "(camisole:1.3), (spaghetti straps:1.2), sleeveless",
+      "negative": "tank top, long sleeves"
+    },
+    {
+      "name": "牛仔外套",
+      "group": "上衣·常规",
+      "positive": "(denim jacket:1.3), (blue jacket:1.1), long sleeves",
+      "negative": "leather jacket, dress"
+    },
+    {
+      "name": "皮夹克",
+      "group": "上衣·常规",
+      "positive": "(black leather jacket:1.3), (leather jacket:1.2), (zipper:1.1), long sleeves",
+      "negative": "denim, dress"
+    },
+    {
+      "name": "西装外套",
+      "group": "上衣·常规",
+      "positive": "(blazer:1.3), (suit jacket:1.1), lapels, long sleeves",
+      "negative": "hoodie, dress"
+    },
+    {
+      "name": "风衣",
+      "group": "上衣·常规",
+      "positive": "(trench coat:1.3), long sleeves, (double-breasted:1.1)",
+      "negative": "short jacket, dress"
+    },
+    {
+      "name": "棒球外套",
+      "group": "上衣·常规",
+      "positive": "(varsity jacket:1.3), long sleeves",
+      "negative": "denim jacket, dress"
+    },
+    {
+      "name": "针织背心",
+      "group": "上衣·常规",
+      "positive": "(sweater vest:1.3), sleeveless",
+      "negative": "long sleeves, dress"
+    },
+    {
+      "name": "露脐上衣",
+      "group": "上衣·常规",
+      "positive": "(crop top:1.3), (midriff:1.2), short sleeves",
+      "negative": "dress, long shirt"
+    },
+    {
+      "name": "水手服上衣",
+      "group": "上衣·常规",
+      "positive": "(sailor collar:1.3), (serafuku:1.2), short sleeves",
+      "negative": "blazer, dress"
+    },
+    {
+      "name": "泡泡袖衬衫",
+      "group": "上衣·常规",
+      "positive": "(puff sleeves:1.3), (blouse:1.3), (frills:1.1)",
+      "negative": "t-shirt, dress"
+    },
+    {
+      "name": "露肩上衣",
+      "group": "上衣·常规",
+      "positive": "(off-shoulder shirt:1.3), (bare shoulders:1.2), long sleeves",
+      "negative": "collared shirt, dress"
+    },
+    {
+      "name": "运动外套",
+      "group": "上衣·常规",
+      "positive": "(track jacket:1.3), (zipper:1.1), long sleeves",
+      "negative": "hoodie, dress"
+    },
+    {
+      "name": "蕾丝白衬衫",
+      "group": "上衣·常规",
+      "positive": "(white blouse:1.3), (lace trim:1.2), (frilled collar:1.1), long sleeves",
+      "negative": "t-shirt, dress"
+    },
+    {
+      "name": "牛仔裤",
+      "group": "下装·常规",
+      "positive": "(jeans:1.3), (denim:1.2), (blue pants:1.1)",
+      "negative": "skirt, shorts"
+    },
+    {
+      "name": "黑色紧身裤",
+      "group": "下装·常规",
+      "positive": "(black pants:1.3), (tight pants:1.2)",
+      "negative": "skirt, jeans"
+    },
+    {
+      "name": "短裤",
+      "group": "下装·常规",
+      "positive": "(shorts:1.3), (blue shorts:1.1)",
+      "negative": "skirt, pants"
+    },
+    {
+      "name": "阔腿裤",
+      "group": "下装·常规",
+      "positive": "(wide-legged pants:1.3), (black pants:1.1)",
+      "negative": "skirt, skinny pants"
+    },
+    {
+      "name": "运动长裤",
+      "group": "下装·常规",
+      "positive": "(sweatpants:1.3), (grey pants:1.1)",
+      "negative": "skirt, jeans"
+    },
+    {
+      "name": "工装裤",
+      "group": "下装·常规",
+      "positive": "(cargo pants:1.3), (olive pants:1.1)",
+      "negative": "skirt, jeans"
+    },
+    {
+      "name": "紧身运动短裤",
+      "group": "下装·常规",
+      "positive": "(spats:1.3), (bike shorts:1.1)",
+      "negative": "skirt, jeans"
+    },
+    {
+      "name": "运动短裤",
+      "group": "下装·常规",
+      "positive": "(gym shorts:1.3)",
+      "negative": "skirt, pants"
+    },
+    {
+      "name": "百褶裙",
+      "group": "下装·常规",
+      "positive": "(pleated skirt:1.3), (navy skirt:1.1)",
+      "negative": "pants, dress"
+    },
+    {
+      "name": "迷你裙",
+      "group": "下装·常规",
+      "positive": "(miniskirt:1.3), (short skirt:1.2)",
+      "negative": "long skirt, pants"
+    },
+    {
+      "name": "长裙",
+      "group": "下装·常规",
+      "positive": "(long skirt:1.3), (maxiskirt:1.2)",
+      "negative": "miniskirt, pants"
+    },
+    {
+      "name": "碎花长裙",
+      "group": "下装·常规",
+      "positive": "(floral skirt:1.3), (floral print:1.2), (long skirt:1.1)",
+      "negative": "pleated skirt, pants"
+    },
+    {
+      "name": "纱裙",
+      "group": "下装·常规",
+      "positive": "(layered skirt:1.3), (frills:1.1)",
+      "negative": "pants, pencil skirt"
+    },
+    {
+      "name": "包臀裙",
+      "group": "下装·常规",
+      "positive": "(pencil skirt:1.3), (black skirt:1.1)",
+      "negative": "pleated skirt, pants"
+    },
+    {
+      "name": "格子裙",
+      "group": "下装·常规",
+      "positive": "(plaid skirt:1.3), (tartan:1.1)",
+      "negative": "pants, plain skirt"
+    },
+    {
+      "name": "皮裙",
+      "group": "下装·常规",
+      "positive": "(leather skirt:1.3), (black skirt:1.1)",
+      "negative": "pleated skirt, pants"
+    },
+    {
+      "name": "黑色连裤袜",
+      "group": "配饰·常规",
+      "positive": "(black pantyhose:1.3), (pantyhose:1.2)",
+      "negative": "bare legs, thighhighs"
+    },
+    {
+      "name": "白色连裤袜",
+      "group": "配饰·常规",
+      "positive": "(white pantyhose:1.3), (pantyhose:1.2)",
+      "negative": "bare legs, black pantyhose"
+    },
+    {
+      "name": "过膝袜",
+      "group": "配饰·常规",
+      "positive": "(black thighhighs:1.3), (thighhighs:1.2), (zettai ryouiki:1.1)",
+      "negative": "pantyhose, knee socks"
+    },
+    {
+      "name": "及膝袜",
+      "group": "配饰·常规",
+      "positive": "(knee socks:1.3), (white knee socks:1.1)",
+      "negative": "thighhighs, pantyhose"
+    },
+    {
+      "name": "短袜",
+      "group": "配饰·常规",
+      "positive": "(white socks:1.3), (ankle socks:1.1)",
+      "negative": "thighhighs, knee socks"
+    },
+    {
+      "name": "蕾丝短袜",
+      "group": "配饰·常规",
+      "positive": "(lace-trimmed socks:1.3), (white socks:1.1)",
+      "negative": "thighhighs, pantyhose"
+    },
+    {
+      "name": "白色运动鞋",
+      "group": "鞋子·常规",
+      "positive": "(white sneakers:1.3), (sneakers:1.2)",
+      "negative": "high heels, boots"
+    },
+    {
+      "name": "黑色高跟鞋",
+      "group": "鞋子·常规",
+      "positive": "(black high heels:1.3), (high heels:1.2), (pumps:1.1)",
+      "negative": "sneakers, flats"
+    },
+    {
+      "name": "玛丽珍鞋",
+      "group": "鞋子·常规",
+      "positive": "(mary janes:1.3), (black footwear:1.1)",
+      "negative": "sneakers, high heels"
+    },
+    {
+      "name": "乐福鞋",
+      "group": "鞋子·常规",
+      "positive": "(loafers:1.3), (brown footwear:1.1)",
+      "negative": "high heels, sneakers"
+    },
+    {
+      "name": "短靴",
+      "group": "鞋子·常规",
+      "positive": "(ankle boots:1.3), (black boots:1.1)",
+      "negative": "sneakers, high heels"
+    },
+    {
+      "name": "长靴",
+      "group": "鞋子·常规",
+      "positive": "(knee boots:1.3), (black boots:1.1)",
+      "negative": "sneakers, sandals"
+    },
+    {
+      "name": "过膝长靴",
+      "group": "鞋子·常规",
+      "positive": "(thigh boots:1.3), (black boots:1.1)",
+      "negative": "knee boots, sneakers"
+    },
+    {
+      "name": "雨靴",
+      "group": "鞋子·常规",
+      "positive": "(rain boots:1.3)",
+      "negative": "sneakers, high heels"
+    },
+    {
+      "name": "凉鞋",
+      "group": "鞋子·常规",
+      "positive": "(sandals:1.3), (strappy sandals:1.1)",
+      "negative": "boots, sneakers"
+    },
+    {
+      "name": "人字拖",
+      "group": "鞋子·常规",
+      "positive": "(flip-flops:1.3)",
+      "negative": "boots, sneakers"
+    },
+    {
+      "name": "拖鞋",
+      "group": "鞋子·常规",
+      "positive": "(slippers:1.3)",
+      "negative": "boots, sneakers"
+    },
+    {
+      "name": "赤脚",
+      "group": "鞋子·常规",
+      "positive": "(barefoot:1.3), (no shoes:1.2)",
+      "negative": "shoes, boots, socks"
+    },
+    {
+      "name": "木屐",
+      "group": "鞋子·常规",
+      "positive": "(geta:1.3)",
+      "negative": "sneakers, high heels"
+    },
+    {
+      "name": "雪地靴",
+      "group": "鞋子·常规",
+      "positive": "(fur-trimmed boots:1.3)",
+      "negative": "sneakers, high heels"
+    },
+    {
+      "name": "镜头·七分身",
+      "positive": "cowboy shot",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "镜头·下半身",
+      "positive": "lower body",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "镜头·正面",
+      "positive": "straight-on",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "镜头·荷兰角",
+      "positive": "dutch angle",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "镜头·窗外视角",
+      "positive": "from outside",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "视线·看向观众",
+      "positive": "looking at viewer",
+      "negative": "looking away",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "视线·看向别处",
+      "positive": "looking away",
+      "negative": "looking at viewer",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "视线·抬头",
+      "positive": "looking up",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "视线·低头",
+      "positive": "looking down",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "视线·回头望",
+      "positive": "looking back",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "视线·侧目",
+      "positive": "looking to the side",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "画面·第一人称",
+      "positive": "pov",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "画面·背对观众",
+      "positive": "facing away",
+      "negative": "looking at viewer",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "画面·多视角设定图",
+      "positive": "multiple views, reference sheet",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "画面·鱼眼",
+      "positive": "fisheye",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "画面·景深虚化",
+      "positive": "depth of field",
+      "negative": "",
+      "group": "视角·镜头"
+    },
+    {
+      "name": "不是幼态",
+      "positive": "mature female",
+      "negative": "loli, child, flat chest, aged down, chibi",
+      "group": "体型"
+    },
+    {
+      "name": "身高·高挑",
+      "positive": "tall female",
+      "negative": "petite",
+      "group": "体型"
+    },
+    {
+      "name": "身高·娇小",
+      "positive": "petite, mature female",
+      "negative": "tall female",
+      "group": "体型"
+    },
+    {
+      "name": "身高·大长腿",
+      "positive": "long legs",
+      "negative": "",
+      "group": "体型"
+    },
+    {
+      "name": "身材·苗条",
+      "positive": "slim, slender",
+      "negative": "chubby, plump",
+      "group": "体型"
+    },
+    {
+      "name": "身材·骨感",
+      "positive": "skinny",
+      "negative": "chubby, plump",
+      "group": "体型"
+    },
+    {
+      "name": "身材·肉感微胖",
+      "positive": "chubby",
+      "negative": "slim, skinny",
+      "group": "体型"
+    },
+    {
+      "name": "身材·丰腴",
+      "positive": "plump, chubby",
+      "negative": "slim, skinny",
+      "group": "体型"
+    },
+    {
+      "name": "曲线·宽胯",
+      "positive": "wide hips",
+      "negative": "",
+      "group": "体型"
+    },
+    {
+      "name": "曲线·粗腿",
+      "positive": "thick thighs",
+      "negative": "",
+      "group": "体型"
+    },
+    {
+      "name": "肌肉·腹肌线条",
+      "positive": "abs",
+      "negative": "",
+      "group": "体型"
+    },
+    {
+      "name": "肌肉·肌肉女",
+      "positive": "muscular female, abs, biceps",
+      "negative": "",
+      "group": "体型"
+    },
+    {
+      "name": "胸型·贫乳",
+      "positive": "small breasts, mature female",
+      "negative": "huge breasts",
+      "group": "体型"
+    },
+    {
+      "name": "胸型·匀称",
+      "positive": "medium breasts",
+      "negative": "huge breasts",
+      "group": "体型"
+    },
+    {
+      "name": "胸型·丰满",
+      "positive": "large breasts",
+      "negative": "flat chest, small breasts",
+      "group": "体型"
+    },
+    {
+      "name": "纯色·白底",
+      "positive": "white background, simple background",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "纯色·灰底",
+      "positive": "grey background, simple background",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "纯色·黑底",
+      "positive": "black background, simple background",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "纯色·渐变底",
+      "positive": "gradient background, simple background",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·卧室",
+      "positive": "indoors, bedroom, bed",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·浴室",
+      "positive": "indoors, bathroom, tile wall",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·客厅",
+      "positive": "indoors, living room, sofa",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·教室",
+      "positive": "indoors, classroom, chalkboard",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·图书馆",
+      "positive": "indoors, library, bookshelf",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·办公室",
+      "positive": "indoors, office, desk",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·酒店房间",
+      "positive": "indoors, hotel room, bed",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·咖啡店",
+      "positive": "indoors, cafe, table",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·日式房间",
+      "positive": "indoors, japanese room, tatami",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "室内·舞台",
+      "positive": "indoors, stage, curtain",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·草地",
+      "positive": "outdoors, grass, field, nature",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·森林",
+      "positive": "outdoors, forest, tree, nature",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·海边",
+      "positive": "outdoors, beach, ocean, sand",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·泳池",
+      "positive": "poolside, pool, water",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·雪地",
+      "positive": "outdoors, snow, snowing, winter",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·花田",
+      "positive": "outdoors, flower field, flowers",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·樱花树下",
+      "positive": "outdoors, cherry blossoms, tree",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·山野",
+      "positive": "outdoors, mountain, scenery, nature",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·温泉",
+      "positive": "outdoors, onsen, hot spring, rocks",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·星空下",
+      "positive": "outdoors, night, night sky, starry sky",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·夕阳下",
+      "positive": "outdoors, sunset, orange sky",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "自然·下雨天",
+      "positive": "outdoors, rain, raining",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "都会·街道",
+      "positive": "outdoors, cityscape, street, road",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "都会·夜景霓虹",
+      "positive": "outdoors, night, cityscape, neon lights, city lights",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "都会·小巷",
+      "positive": "outdoors, alley, wall",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "都会·天台",
+      "positive": "outdoors, rooftop, cityscape, railing",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "都会·电车",
+      "positive": "train interior, train, window",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "都会·便利店",
+      "positive": "indoors, convenience store, shelf",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "古风·神社",
+      "positive": "outdoors, shrine, torii, east asian architecture",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "古风·宫殿",
+      "positive": "indoors, palace, throne room, pillar",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "幻想·赛博朋克",
+      "positive": "cyberpunk, cityscape, neon lights, science fiction",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "幻想·宇宙",
+      "positive": "space, galaxy, starry sky, planet",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "幻想·废墟",
+      "positive": "ruins, fantasy, ancient",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "幻想·魔法阵",
+      "positive": "magic circle, fantasy",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "幻想·蒸汽朋克",
+      "positive": "steampunk, gears, machinery",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "幻想·城堡",
+      "positive": "castle, architecture, scenery",
+      "negative": "",
+      "group": "场景·背景"
+    },
+    {
+      "name": "人数·只有一人",
+      "group": "人数",
+      "positive": "1girl, solo",
+      "negative": "multiple girls, multiple boys, 2girls, 3girls, 4girls, 5girls, 6+girls, 2boys, 3boys, 1boy, 1other, group, crowd"
+    },
+    {
+      "name": "人数·只有一人·男",
+      "group": "人数",
+      "positive": "1boy, solo, male focus",
+      "negative": "1girl, 2girls, 3girls, multiple girls, multiple boys, 2boys, 3boys, 1other, group, crowd",
+      "drop": "1girl"
+    },
+    {
+      "name": "人数·一女一男",
+      "group": "人数",
+      "positive": "1boy",
+      "negative": "2girls, 3girls, 4girls, multiple girls, multiple boys, 2boys, 3boys, 1other, group, crowd",
+      "drop": "solo"
+    },
+    {
+      "name": "人数·两个女",
+      "group": "人数",
+      "positive": "2girls",
+      "negative": "1boy, 3girls, 4girls, 5girls, 6+girls, multiple girls, multiple boys, 2boys, 3boys, 1other, group, crowd",
+      "drop": "1girl, solo"
+    },
+    {
+      "name": "人数·两女一男",
+      "group": "人数",
+      "positive": "1boy, 2girls",
+      "negative": "3girls, 4girls, 5girls, 6+girls, multiple girls, multiple boys, 2boys, 3boys, 1other, group, crowd",
+      "drop": "1girl, solo"
+    },
+    {
+      "name": "人数·三个女",
+      "group": "人数",
+      "positive": "3girls",
+      "negative": "1boy, 4girls, 5girls, 6+girls, multiple girls, multiple boys, 2boys, 3boys, 1other, group, crowd",
+      "drop": "1girl, solo"
+    },
+    {
+      "name": "人数·多人",
+      "group": "人数",
+      "positive": "multiple girls, 6+girls",
+      "negative": "1boy, 2boys, 3boys, multiple boys, 1other, 1girl, solo",
+      "drop": "1girl, solo"
+    },
+    {
+      "name": "人数·没有人物",
+      "group": "人数",
+      "positive": "no humans, scenery",
+      "negative": "1girl, 1boy, 2girls, 1other, solo, person, group, crowd, multiple girls, multiple boys",
+      "drop": "1girl, solo, full body"
+    },
+    {
+      "name": "不要多视角分镜",
+      "group": "消除·负向",
+      "positive": "",
+      "negative": "multiple views, reference sheet, character sheet, comic, manga, split panel, panels, 2koma, 3koma, 4koma, grid, collage, different views, storyboard"
+    },
+    {
+      "name": "不要文字署名",
+      "group": "消除·负向",
+      "positive": "",
+      "negative": "text, speech bubble, dialogue, caption, signature, artist name, username, logo, watermark, text watermark, copyright name"
+    },
+    {
+      "name": "不要多余肢体",
+      "group": "消除·负向",
+      "positive": "",
+      "negative": "bad hands, extra digits, fewer digits, missing fingers, extra fingers, fused fingers, mutated hands, extra arms, extra legs, malformed limbs, bad proportions"
+    },
+    {
+      "name": "不要模糊压缩",
+      "group": "消除·负向",
+      "positive": "",
+      "negative": "jpeg artifacts, blurry, out of focus, chromatic aberration"
+    },
+    {
+      "name": "镜前自拍·常服",
+      "group": "动作·常规",
+      "positive": "masterpiece, best quality, highres, absurdres, ultra detailed, 1girl, (solo:1.2), mature female, full body, from front, (selfie:1.3), (mirror:1.3), (taking picture:1.2), (cellphone:1.2), (looking at phone:1.1), (hand up:1.0), (fully clothed:1.3)",
+      "negative": "lowres, bad anatomy, bad hands, missing fingers, extra digits, extra arms, extra legs, text, watermark, worst quality, low quality, 2girls, multiple girls, duplicate, 3girls, 4girls, 5girls, 6+girls, crowd, group, extra person, second character, nude, naked, topless, bottomless, see-through, transparent clothes, lingerie, bra, panties, nsfw"
+    },
+    {
+      "name": "光影·逆光剪影",
+      "group": "光影·氛围",
+      "positive": "backlighting, rim light, lens flare, sunbeam, silhouette, dramatic lighting",
+      "negative": "flat lighting, dull colors"
+    },
+    {
+      "name": "光影·柔和窗光",
+      "group": "光影·氛围",
+      "positive": "soft lighting, window light, from side, gentle shadows, bright background",
+      "negative": "harsh shadows, overexposed"
+    },
+    {
+      "name": "光影·夜景霓虹",
+      "group": "光影·氛围",
+      "positive": "neon lights, night, city lights, colorful reflection, rim lighting, bokeh",
+      "negative": "daylight, flat lighting"
+    },
+    {
+      "name": "光影·丁达尔光束",
+      "group": "光影·氛围",
+      "positive": "god rays, light rays, volumetric lighting, dust in air, from above",
+      "negative": "flat lighting, hazy"
+    },
+    {
+      "name": "氛围·电影感",
+      "group": "光影·氛围",
+      "positive": "cinematic lighting, depth of field, color grading, dramatic angle, movie scene",
+      "negative": "amateur photo, flat colors"
+    },
+    {
+      "name": "场景·摄影棚",
+      "group": "场景·背景",
+      "positive": "studio, studio lighting, grey background, simple background, professional photo",
+      "negative": "cluttered background, outdoor"
+    },
+    {
+      "name": "镜头·全身远景",
+      "group": "视角·镜头",
+      "positive": "long shot, full body, wide angle, from far, scenery focus, deep of field",
+      "negative": "close-up, cropped body, portrait"
+    }
+  ]
+}
