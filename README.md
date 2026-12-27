@@ -1,9 +1,14 @@
-# AIDraw · 本地 AI 绘图工作台（客户发布版 v1.1.1）
+# AIDraw · 本地 AI 绘图工作台（开源版 v1.1.1）
 
 Windows 上的 ComfyUI 出图客户端：**提示词、预设、LoRA、出图全流程都在你自己电脑上跑，不联网、不上传任何东西**。
 唯一访问的地址是本机 `127.0.0.1:8188`（你自己的 ComfyUI）。
 
-这个仓库只放**客户要用的东西**：程序本体 + 给 AI 助手读的装机手册。不含任何模型权重文件。
+这是**开源发布**：完整源码 + 打包好的 exe + 268 条预设提示词库 + 给 AI 助手读的装机手册，使用和修改都不设门槛（见文末「许可」）。
+**仓库里没有任何模型权重**（`.safetensors` 命中 0 个，整个仓库约 31 MB 全是程序与文本）——软件归软件，模型归模型。
+
+```bash
+git clone --branch v1.1.1 https://github.com/lufei66dang/aidraw-public.git
+```
 
 ## 你该走哪条路
 
@@ -17,8 +22,8 @@ Windows 上的 ComfyUI 出图客户端：**提示词、预设、LoRA、出图全
 3. 把 `AIDraw_01_发售版\` 整个文件夹放到一个**不含中文和空格**的路径（例：`D:\AIDraw\`），双击 `AIDraw.exe`。
 4. 手册：[`AIDraw_01_发售版\使用说明.md`](AIDraw_01_发售版/使用说明.md)。
 
-**只想下载不用 git**：仓库页面上方 `Code → Download ZIP`，或直接开
-`https://github.com/lufei66dang/aidraw/archive/refs/heads/main.zip`
+**只想下载不想用 git**：仓库页面上方 `Code → Download ZIP`，或直接开
+`https://github.com/lufei66dang/aidraw-public/archive/refs/tags/v1.1.1.zip`（想跟最新版把 `tags/v1.1.1` 换成 `heads/main`）
 
 ## 仓库里有什么
 
@@ -55,7 +60,16 @@ Windows 上的 ComfyUI 出图客户端：**提示词、预设、LoRA、出图全
 ## 三件要提前知道的事
 
 - **仓库里没有模型和 LoRA 权重**（软件与模型分开发）。`data\*.json` 只是名单，把文件放进 `ComfyUI\models\loras` 才生效，详见下载清单。
-- **角色档案是第三方 IP 的训练产物**（芙宁娜 / 甘雨 / 卡芙卡 / 初音未来），本包只登记名单不含权重，能不能下、许可条款由下载者自己核对。
+- **角色档案是第三方 IP 的训练产物**（芙宁娜 / 甘雨 / 卡芙卡 / 初音未来），本仓库只登记名单、不分发权重，能不能下、许可条款由使用者自己核对。
 - 程序**不需要账号、不联网**，装在你自己的目录里；删掉整个文件夹就是完全卸载（`出图\` 里是你自己的成品，删之前自己备份）。
 
-有问题联系卖家，说明「版本号 v1.1.1 + `doctor.py` 打印的 `[FAIL]` 行」最快。
+## 许可
+
+- **代码与部署包**（`app.py`、`AIDraw.exe`、`AIDraw_03_AI部署包\`）：**MIT**，全文见根目录 [`LICENSE`](LICENSE)。用、改、再发布都行，不需要署名以外的任何条件。
+- **预设提示词库**（`data\` 下那 4 个 json）：同样按 MIT 放行，随便改随便搬。
+- **模型不在此列**：底模 Illustrious-XL v2.0 是 CreativeML OpenRAIL-M，各条 LoRA 听各自作者的条款；本仓库不复制或分发任何权重。
+- 想改界面或加预设：`app.py` 是单文件（Tkinter，无框架依赖），改完跑同目录 `打包EXE.bat` 就能重新出 exe。
+
+有问题、有想法、报 bug：直接开 Issue → **https://github.com/lufei66dang/aidraw-public/issues**
+附上「版本号 v1.1.1 + `doctor.py` 打印的 `[FAIL]` 行」定位最快。
+
